@@ -1,6 +1,6 @@
 # Multi-Label Emotion Classification of Quranic Arabic Text: Tokenizer Orthographic Compatibility, Imbalance Mitigation, and SHAP Interpretability
 
-Code for the experiments of *[paper title, venue, year]*. The 15-label task covers the 6,218 verses of
+Code for the experiments of Multi-Label Emotion Classification of Quranic Arabic Text: Tokenizer Orthographic Compatibility, Imbalance Mitigation, and SHAP Interpretability. The 15-label task covers the 6,218 verses of
 the Quranic emotion corpus that keep at least one label after rare labels (< 15 verses) are removed.
 
 **No dataset text is included.** The split is distributed as row indices (`frozen_split_indices.json`).
