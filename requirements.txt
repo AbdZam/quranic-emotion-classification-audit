@@ -1,0 +1,14 @@
+# Versions used for every result in the paper (Python 3.13.5, CUDA 13.0, RTX 5070 Ti).
+# Install the CUDA build of torch first, e.g.:
+#   pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu130
+torch==2.10.0
+transformers==5.3.0
+tokenizers==0.22.2
+scikit-learn==1.8.0
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.17.1
+shap==0.51.0
+matplotlib==3.10.8
+# iterative-stratification 0.1.9 pins an old scikit-learn in its metadata; it works with 1.8.0.
+# Install it without dependencies:  pip install iterative-stratification==0.1.9 --no-deps
